@@ -1,0 +1,8 @@
+{
+  "name": "AirPlay TV",
+  "tagline": "AirPlay-приёмник для Android TV: зеркалирование экрана и Apple Music. Меньше 1 МБ",
+  "description": "AirPlay-приёмник для Android TV: зеркалирование экрана, lossless Apple Music и DACP-пульт. Чистый Kotlin, без нативных библиотек, меньше 1 МБ.",
+  "category": "media",
+  "icon": "app/src/main/res/drawable-nodpi/ic_launcher.png",
+  "screenshots": ["docs/screenshots/launcher.png", "docs/screenshots/music-2.png", "docs/screenshots/idle-2.png"]
+}
